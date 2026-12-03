@@ -4,7 +4,9 @@
 # MALA PRACTICA (a proposito): secretos escritos a fuego en el codigo.
 # En un proyecto real vendrian de un gestor de secretos, nunca del repositorio.
 
-STRIPE_API_KEY = "sk_live_51H8xZ4bQn2kTq0rMabcdEFGHijklMNOPqrstUVWXyz0123"
-DB_PASSWORD = "SuperSecret_DB_Passw0rd!"
+import os
+
+STRIPE_API_KEY = os.environ.get("STRIPE_API_KEY")
+DB_PASSWORD = os.environ.get("DB_PASSWORD")
 
 DEBUG = True
